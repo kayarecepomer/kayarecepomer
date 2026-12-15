@@ -1,0 +1,5 @@
+I'd love to be a Community Lead because the best part of my RBC internship has been the people. I've built a wide network across the intern community, and we often get together after work. I want to help other interns find that same sense of belonging.
+
+At the University of Toronto, where I'm a third-year Computer Science student and a [minor] minor, I've been part of the Computer Science Student Union. Through the ASA program, I currently mentor first-year CS students as they look for internships. I've also mentored high school students with the Canadian Turkish Friendship Community, volunteered with the Canadian Red Cross, and spent four months in Calgary with Katimavik. I'm a natural organizer and I love bringing people together.
+
+I'd be a great fit for Media, Sports and Video Games. I've watched over a thousand movies ([Letterboxd link]) and I love books and series just as much. I watch soccer every week, follow basketball (Go Raptors!), and have played on a U of T intramural team for the past two years. I also just put more than 100 hours into GTA 6, and I'm a huge Smash Bros. fan.
